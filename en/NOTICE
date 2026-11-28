@@ -1,0 +1,21 @@
+Promus is an independent personal open-source project. It is not affiliated
+with, endorsed by, or supported by Microsoft, NVIDIA, or ASUS.
+
+Windows is a trademark of Microsoft Corporation. NVIDIA is a trademark of
+NVIDIA Corporation. ASUS is a trademark of ASUSTeK Computer Inc. Other names
+may be trademarks of their respective owners. They are used here only to
+describe the software and hardware Promus works with.
+
+NVML (nvml.dll) is part of the NVIDIA display driver. Promus loads it at run
+time from the driver already installed on the user's computer; Promus does
+not include or redistribute it.
+
+Promus 是独立的个人开源项目，与 Microsoft、NVIDIA、ASUS 没有关联，
+也没有得到它们的认可或支持。
+
+Windows 是 Microsoft Corporation 的商标，NVIDIA 是 NVIDIA Corporation 的商标，
+ASUS 是 ASUSTeK Computer Inc. 的商标，其他名称可能是各自所有者的商标。
+这里提到它们，只是为了说明 Promus 兼容的软件和硬件。
+
+NVML（nvml.dll）是 NVIDIA 显卡驱动的一部分。Promus 在运行时从用户电脑上
+已经安装的驱动里加载它，不包含、也不分发它。

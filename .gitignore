@@ -1,0 +1,26 @@
+# 构建产物:安装包放 GitHub Releases,不进仓库
+dist/
+*.exe
+*.pdb
+obj/
+bin/
+
+# 运行时数据(绝不能提交:里面有你的进程名、路径和配置)
+data/
+logs/
+gpu-pref-backups/
+*.ini
+*.log
+update.txt
+portable.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# 编辑器 / 系统
+.vs/
+.vscode/
+*.user
+Thumbs.db
+desktop.ini

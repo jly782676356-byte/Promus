@@ -1,0 +1,26 @@
+# Build output: installers go to GitHub Releases, not into the repository
+dist/
+*.exe
+*.pdb
+obj/
+bin/
+
+# Runtime data (never commit: it contains your process names, paths and settings)
+data/
+logs/
+gpu-pref-backups/
+*.ini
+*.log
+update.txt
+portable.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors / OS
+.vs/
+.vscode/
+*.user
+Thumbs.db
+desktop.ini
